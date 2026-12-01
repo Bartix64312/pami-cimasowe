@@ -1,0 +1,32 @@
+=== Porównanie: plain_przed.img vs plain_po.img ===
+Rozmiar bloku: 512 B
+  Zmienione bloki: 1797 / 614400
+  Łącznie zmienionych bajtów: 172772
+  Średnio zmienionych bajtów w zmienionym bloku: 96.14 B (18.8%)
+
+Rozmiar bloku: 4096 B
+  Zmienione bloki: 390 / 76800
+  Łącznie zmienionych bajtów: 172772
+  Średnio zmienionych bajtów w zmienionym bloku: 443.01 B (10.8%)
+
+Rozmiar bloku: 8192 B
+  Zmienione bloki: 209 / 38400
+  Łącznie zmienionych bajtów: 172772
+  Średnio zmienionych bajtów w zmienionym bloku: 826.66 B (10.1%)
+
+=== Porównanie: luks_przed.img vs luks_po.img ===
+Rozmiar bloku: 512 B
+  Zmienione bloki: 1217 / 614400
+  Łącznie zmienionych bajtów: 285614
+  Średnio zmienionych bajtów w zmienionym bloku: 234.69 B (45.8%)
+
+Rozmiar bloku: 4096 B
+  Zmienione bloki: 257 / 76800
+  Łącznie zmienionych bajtów: 285614
+  Średnio zmienionych bajtów w zmienionym bloku: 1111.34 B (27.1%)
+
+Rozmiar bloku: 8192 B
+  Zmienione bloki: 142 / 38400
+  Łącznie zmienionych bajtów: 285614
+  Średnio zmienionych bajtów w zmienionym bloku: 2011.37 B (24.6%)
+

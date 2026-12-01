@@ -1,0 +1,25 @@
+ Reads Requeued:         0		 Writes Requeued:         0
+ Reads Completed:        4,       48KiB	 Writes Completed:       21,      288KiB
+ Read Merges:            0,        0KiB	 Write Merges:            5,       20KiB
+ Read depth:             3        	 Write depth:            13
+ IO unplugs:             0        	 Timer unplugs:           0
+CPU1 (trace_plain):
+ Reads Queued:         107,     1780KiB	 Writes Queued:          60,      252KiB
+ Read Dispatches:      128,     1780KiB	 Write Dispatches:       23,      252KiB
+ Reads Requeued:         0		 Writes Requeued:         0
+ Reads Completed:      128,     1780KiB	 Writes Completed:       36,      252KiB
+ Read Merges:            0,        0KiB	 Write Merges:           32,      128KiB
+ Read depth:             3        	 Write depth:            13
+ IO unplugs:             0        	 Timer unplugs:           0
+
+Total (trace_plain):
+ Reads Queued:         110,     1828KiB	 Writes Queued:          86,      540KiB
+ Read Dispatches:      132,     1828KiB	 Write Dispatches:       43,      540KiB
+ Reads Requeued:         0		 Writes Requeued:         0
+ Reads Completed:      132,     1828KiB	 Writes Completed:       57,      540KiB
+ Read Merges:            0,        0KiB	 Write Merges:           37,      148KiB
+ IO unplugs:             0        	 Timer unplugs:           0
+
+Throughput (R/W): 7030KiB/s / 2076KiB/s
+Events (trace_plain): 890 entries
+Skips: 0 forward (0 -   0.0%)
